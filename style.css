@@ -148,7 +148,20 @@ dt{font-size:12px;font-weight:600;color:var(--redup);line-height:16px;letter-spa
 dd{overflow-wrap:anywhere}
 dl.hijau dt{color:var(--pistachio-tua)}
 
+ul.syarat{list-style:none;display:flex;flex-direction:column;gap:8px}
+.syarat li{display:flex;gap:8px;color:var(--cokelat)}
+.syarat svg{color:var(--pistachio-tua);margin-top:3px}
+.svc p.sla{color:var(--pistachio-tua);font-size:12px;font-weight:600;letter-spacing:.2px;margin-top:8px}
+.tebal-dd dd{font-weight:600}
+
 /* Formulir */
+.grup .peran.tiga{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.peran.tiga .opsi{padding:17px 12px;gap:6px}
+.unggah{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;background:var(--krem-tua);border:2px dashed var(--garis-input);border-radius:16px;padding:24px}
+.unggah b{font-weight:600;overflow-wrap:anywhere}
+.unggah svg{width:24px;height:24px;color:var(--pistachio-tua)}
+.f .unggah input{position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}
+.unggah:focus-within{border-color:var(--pistachio-tua)}
 .sempit{max-width:896px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:32px}
 form{padding:32px;display:flex;flex-direction:column;gap:24px}
 .pasang{display:grid;grid-template-columns:1fr 1fr;gap:24px}
@@ -170,7 +183,7 @@ em{color:var(--merah);font-style:normal}
 .progres .kini i,.lewat i{background:var(--pistachio);border-color:var(--pistachio)}
 .grup{display:flex;flex-direction:column;gap:8px;min-width:0}
 .peran,.pilih-jenis,.pilih-gejala,.pilih-pc{display:grid;gap:16px}
-.peran{grid-template-columns:1fr 1fr}
+.peran:not(.tiga){grid-template-columns:1fr 1fr}
 .pilih-jenis{grid-template-columns:repeat(3,minmax(0,1fr))}
 .pilih-gejala{grid-template-columns:1fr 1fr;gap:12px}
 .pilih-pc{grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}

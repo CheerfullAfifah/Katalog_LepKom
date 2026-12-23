@@ -17,12 +17,20 @@ const IKON = {
   "search": "M795-93 526-361q-29 23-68.5 36T372-312q-115 0-195-80T97-585q0-113 80-193t194-80q113 0 192.5 80T643-585q0 45-12.5 83.5T593-429l270 268-68 68ZM371-406q75 0 126.5-52T549-585q0-75-51.5-127T371-764q-75 0-127.5 52T191-585q0 75 52.5 127T371-406Z",
   "send": "M97-136v-688l813 344L97-136Zm83-128 516-216-516-219v146l253 73-253 71v145Zm0 0v-435 435Z",
   "add": "M433-433H175v-94h258v-259h94v259h259v94H527v258h-94v-258Z",
-  "check": "M378-222 130-470l68-68 180 180 383-383 68 68-451 451Z"
+  "check": "M378-222 130-470l68-68 180 180 383-383 68 68-451 451Z",
+  "mail": "M149-135q-39.05 0-66.53-27.48Q55-189.95 55-229v-502q0-39.46 27.47-67.23Q109.95-826 149-826h662q39.46 0 67.23 27.77Q906-770.46 906-731v502q0 39.05-27.77 66.52Q850.46-135 811-135H149Zm331-295L149-653v424h662v-424L480-430Zm0-83 327-218H154l326 218ZM149-653v-78 502-424Z",
+  "wifi": "M417-154q-27-27-27-63t27-63q27-27 63-27t63 27q27 27 27 63t-27 63q-27 27-63 27t-63-27ZM248-341l-79-78q70-70 146.5-105.5T480-560q88 0 164.5 35T791-420l-79 79q-61-59-117-82.5T480-447q-59 0-115 23.5T248-341ZM79-510 0-589q93-95 216.5-153T480-800q140 0 263.5 58T960-589l-79 79q-88-81-186-129t-215-48q-117 0-215 48T79-510Z",
+  "lock_reset": "M480-55q-90.77 0-170.19-35.63-79.41-35.63-137.61-96Q114-247 82.5-328T56-499h96q-5 71 18.68 134.43 23.68 63.44 68 111.5Q283-205 345.5-176.5 408-148 480.33-148 618-148 714.5-244.32t96.5-234.5Q811-617 714.63-713.5T480-810q-88.58 0-162.68 42.96Q243.22-724.08 200-653h120v94H55v-267h93v86q57-76 143.07-121 86.06-45 188.93-45 88.34 0 165.88 33.4 77.54 33.41 135.46 91.39 57.92 57.97 91.29 135.59Q906-568 906-479.78t-33.45 165.66q-33.44 77.43-91.5 135.28Q723-121 645.59-88 568.19-55 480-55Zm-80-270q-14 0-24.5-10.5T365-360v-120q0-14 11.5-24.5T405-515v-45q0-31 22-53t53-22q31 0 53 22t22 53v45q17 0 28.5 10.5T595-480v120q0 14-10.5 24.5T560-325H400Zm35-190h90v-45q0-19-13-32t-32-13q-19 0-32 13t-13 32v45Z",
+  "devices": "M488-557ZM55-135v-94h433v94H55Zm133-154q-39.46 0-67.23-27.77Q93-344.54 93-384v-347q0-39.46 27.77-67.23Q148.54-826 188-826h584q39.05 0 66.53 27.77Q866-770.46 866-731H188v347h300v95H188Zm638 75v-378H627v378h199Zm-207 79q-29 0-50-21t-21-50v-395q0-29.25 21-49.63Q590-671 619-671h216q29 0 50 20.37 21 20.38 21 49.63v395q0 29-21 50t-50 21H619Zm108-342q15.47 0 26.73-11Q765-499 765-514q0-15.47-11.27-26.73Q742.47-552 726.52-552 712-552 701-540.73q-11 11.26-11 27.21Q690-499 701-488t26 11Zm0 74Z",
+  "download_for_offline": "M280-284h400v-60H280v60Zm197-122 158-157-42-42-85 84v-199h-60v199l-85-84-42 42 156 157Zm3.14 351Q392-55 314.51-88.08q-77.48-33.09-135.41-91.02-57.93-57.93-91.02-135.27Q55-391.72 55-479.86 55-569 88.08-646.49q33.09-77.48 90.86-134.97 57.77-57.48 135.19-91.01Q391.56-906 479.78-906q89.22 0 166.83 33.45 77.6 33.46 135.01 90.81t90.89 134.87Q906-569.34 906-480q0 88.28-33.53 165.75t-91.01 135.28q-57.49 57.8-134.83 90.89Q569.28-55 480.14-55Zm-.14-94q138 0 234.5-96.37T811-480q0-138-96.5-234.5t-235-96.5q-137.5 0-234 96.5t-96.5 235q0 137.5 96.37 234T480-149Zm0-331Z",
+  "language": "M313.5-88q-77.5-33-135-91T88-315q-33-78-33-167t33-166.5Q121-726 178.5-783t135-90Q391-906 480-906t166.5 33q77.5 33 135 90t91 134.5Q906-571 906-482t-33.5 167q-33.5 78-91 136t-135 91Q569-55 480-55T313.5-88ZM479-146q32-35 55-80.5T573-336H388q13 60 36 107t55 83Zm-82-12q-26-36-42.5-80T326-336H180q36 70 85 109.5T397-158Zm165-1q70-22 126.5-67.5T779-336H635q-13 53-30 97t-43 80ZM161-393h154q-3-27-3.5-48t-.5-41q0-25 1-43.5t4-42.5H161q-7 24-9.5 42t-2.5 44q0 25 2.5 45t9.5 44Zm216 0h207q3-31 3.5-50t.5-39q0-20-.5-37.5T584-568H377q-4 31-5 48.5t-1 37.5q0 20 1 39t5 50Zm267 0h154q6-24 9-44t3-45q0-26-3-44t-9-42H645q1 36 2 53t1 33q0 21-1.5 40t-2.5 49Zm-10-233h145q-32-67-88.5-112.5T561-802q26 36 43 78.5t30 97.5Zm-246 0h186q-10-51-36-100.5T479-812q-29 26-50.5 69T388-626Zm-208 0h147q11-52 26.5-94t42.5-81q-74 18-128.5 62T180-626Z",
+  "upload_file": "M452-208h60v-205l84 84 42-42-158-153-155 155 42 42 85-86v205ZM229-55q-39.05 0-66.52-27.47Q135-109.95 135-149v-662q0-39.46 27.48-67.23Q189.95-906 229-906h363l234 234v523q0 39.05-27.77 66.53Q770.46-55 731-55H229Zm313-570v-186H229v662h502v-476H542ZM229-811v186-186 662-662Z"
 };
 
 // ---------- Data contoh ----------
 const layanan = {
   daya: {
+    sla: '1 hari kerja',
     nama: 'Komputer Tidak Dapat Dinyalakan', ikon: 'power_settings_new',
     gejala: ['Tombol daya tidak merespons', 'Lampu indikator mati', 'Kabel daya terlepas'],
     ringkas: 'Unit PC tidak merespons saat tombol daya ditekan, lampu indikator mati, atau listrik tidak mengalir.',
@@ -31,6 +39,7 @@ const layanan = {
     periksa: 'kabel daya, sumber listrik, CPU, dan monitor'
   },
   monitor: {
+    sla: '4 jam kerja',
     nama: 'Monitor Tidak Menyala', ikon: 'monitor',
     gejala: ['Layar gelap', 'Tidak ada sinyal (no signal)', 'Layar berkedip'],
     ringkas: 'Layar tetap gelap, muncul pesan tidak ada sinyal (no signal), atau tampilan berkedip tidak normal.',
@@ -39,6 +48,7 @@ const layanan = {
     periksa: 'monitor, kabel display, kabel daya, dan CPU'
   },
   bluescreen: {
+    sla: '1 hari kerja',
     nama: 'Blue Screen', ikon: 'error',
     gejala: ['Layar biru mendadak', 'Restart berulang', 'Muncul saat membuka aplikasi'],
     ringkas: 'Sistem operasi Windows 10 Pro berhenti mendadak dengan layar biru atau melakukan restart berulang.',
@@ -47,6 +57,7 @@ const layanan = {
     periksa: 'monitor, CPU, kabel, dan perangkat terkait'
   },
   cpu: {
+    sla: '2 hari kerja',
     nama: 'Gangguan CPU', ikon: 'memory',
     gejala: ['Kinerja sangat lambat', 'Terdengar bunyi bip', 'Kipas berisik', 'Cepat panas'],
     ringkas: 'Kinerja CPU sangat lambat, terdengar bunyi bip, kipas berisik, atau unit cepat panas saat praktikum.',
@@ -55,6 +66,7 @@ const layanan = {
     periksa: 'CPU, kipas pendingin, kabel, dan perangkat terkait'
   },
   pendukung: {
+    sla: '4 jam kerja',
     nama: 'Perangkat Pendukung', ikon: 'keyboard',
     gejala: ['Keyboard bermasalah', 'Mouse bermasalah', 'Kabel rusak atau longgar', 'Koneksi LAN terputus'],
     ringkas: 'Kerusakan pada keyboard, mouse, kabel daya, kabel display, atau koneksi jaringan LAN pada meja PC.',
@@ -64,8 +76,52 @@ const layanan = {
   }
 };
 
+// Layanan TI umum (pengajuan, bukan gangguan komputer)
+const UMUM = ['Berstatus mahasiswa aktif, dosen, atau staf terdaftar.', 'Memiliki NIM/NIP yang valid.'];
+const layananTI = {
+  email: {
+    nama: 'Email Kampus', ikon: 'mail', kategori: 'Komunikasi', sla: '1 hari kerja', berkas: true, pj: 'Divisi Identitas &amp; Layanan Pengguna TI',
+    ringkas: 'Aktivasi dan pengelolaan akun surat elektronik resmi berdomain kampus untuk aktivitas akademik dan administrasi.',
+    deskripsi: 'Layanan Email Kampus menyediakan alamat surat elektronik resmi institusi dengan kapasitas penyimpanan cloud terintegrasi, akses kalender akademik, serta autentikasi Single Sign-On (SSO) untuk seluruh aplikasi pembelajaran dan administrasi kampus.',
+    syarat: ['Berstatus mahasiswa aktif, dosen tetap/tidak tetap, atau staf administrasi terdaftar.', 'Memiliki NIM/NIP yang valid dan tercatat pada pangkalan data akademik atau kepegawaian.', 'Melampirkan pindaian Kartu Tanda Mahasiswa (KTM) atau Kartu Pegawai yang masih berlaku.'],
+    gejala: ['Aktivasi akun baru', 'Akun tidak bisa dibuka', 'Penyimpanan penuh']
+  },
+  wifi: {
+    nama: 'Akses Wi-Fi', ikon: 'wifi', kategori: 'Jaringan', sla: '4 jam kerja',
+    ringkas: 'Pendaftaran perangkat dan pemulihan koneksi Wi-Fi kampus di area gedung kuliah, laboratorium, dan perpustakaan.',
+    syarat: [...UMUM, 'Menyebutkan lokasi dan jenis perangkat yang digunakan.'],
+    gejala: ['Daftarkan perangkat baru', 'Tidak bisa terhubung', 'Koneksi lambat atau terputus']
+  },
+  sandi: {
+    nama: 'Reset Password', ikon: 'lock_reset', kategori: 'Akun', sla: '2 jam kerja',
+    ringkas: 'Pemulihan kata sandi akun SSO terpadu untuk mengakses portal akademik, e-learning, dan layanan pegawai.',
+    syarat: [...UMUM, 'Memiliki email kontak yang aktif untuk menerima tautan pemulihan.'],
+    gejala: ['Lupa kata sandi', 'Akun terkunci', 'Kata sandi kedaluwarsa']
+  },
+  pinjam: {
+    nama: 'Pinjam Perangkat', ikon: 'devices', kategori: 'Fasilitas', sla: '1 hari kerja',
+    ringkas: 'Peminjaman laptop, proyektor portabel, dan perangkat presentasi untuk kegiatan seminar atau perkuliahan.',
+    syarat: [...UMUM, 'Menyebutkan keperluan serta tanggal pinjam dan kembali.', 'Mengembalikan perangkat dalam kondisi baik.'],
+    gejala: ['Laptop', 'Proyektor portabel', 'Perangkat presentasi']
+  },
+  software: {
+    nama: 'Instalasi Software', ikon: 'download_for_offline', kategori: 'Fasilitas', sla: '2 hari kerja',
+    ringkas: 'Permintaan pemasangan perangkat lunak berlisensi kampus pada komputer laboratorium maupun perangkat dinas.',
+    syarat: [...UMUM, 'Perangkat lunak yang diminta berlisensi kampus atau berlisensi bebas.'],
+    gejala: ['Pasang software baru', 'Perbarui versi software', 'Aktivasi lisensi']
+  },
+  hosting: {
+    nama: 'Hosting Website', ikon: 'language', kategori: 'Komunikasi', sla: '3 hari kerja',
+    ringkas: 'Penyediaan ruang hosting dan subdomain resmi kampus untuk unit kerja, laboratorium riset, dan organisasi mahasiswa.',
+    syarat: ['Diajukan atas nama unit kerja, laboratorium riset, atau organisasi mahasiswa.', 'Memiliki penanggung jawab dengan NIM/NIP yang valid.', 'Menyebutkan nama subdomain yang diinginkan.'],
+    gejala: ['Hosting dan subdomain baru', 'Tambah kapasitas', 'Website tidak bisa diakses']
+  }
+};
+const cariLayanan = nama => Object.values({ ...layanan, ...layananTI }).find(l => l.nama === nama);
+
 const STATUS = ['Dilaporkan', 'Diperiksa', 'Ditangani', 'Diteruskan ke Teknisi', 'Diuji', 'Selesai'];
 const PERIKSA = ['Monitor', 'CPU', 'Kabel', 'Perangkat Terkait'];
+const PERIKSA_TI = ['Identitas Pemohon', 'NIM / NIP', 'Persyaratan', 'Ketersediaan Layanan'];
 
 const tiket = [
   { no: 41, pc: 'PC-07', jenis: 'Blue Screen', tgl: '23 Des 2026', status: 'Dilaporkan', pelapor: 'Mahasiswa Praktikum', ket: 'Muncul layar biru saat menjalankan Visual Studio pada sesi praktikum pemrograman.', cek: ['Monitor', 'CPU', 'Kabel'], tindakan: 'Pemeriksaan berkas sistem Windows 10 Pro 22H2, pembaruan driver grafis, dan pengecekan suhu CPU.', hasil: '' },
@@ -86,6 +142,7 @@ const riwayat = [
 
 let nomorBaru = 42;
 let filterStatus = 'Semua';
+let filterLayanan = 'Semua';
 const DAFTAR_PC = Array.from({ length: 20 }, (_, i) => 'PC-' + String(i + 1).padStart(2, '0'));
 
 // ---------- Alat bantu ----------
@@ -97,6 +154,7 @@ const aman = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`); /
 const kode = n => 'LAB-2026-' + String(n).padStart(4, '0');
 const kelas = { 'Ditangani': 'ditangani', 'Diteruskan ke Teknisi': 'diteruskan', 'Diuji': 'diuji', 'Selesai': 'selesai', 'Berfungsi': 'selesai', 'Belum Berfungsi': 'ditangani' };
 const tag = (s, teks = s) => `<span class="tag ${kelas[s] || ''}">${teks}</span>`;
+const statusTiket = t => tag(t.status, t.ti && t.status === 'Dilaporkan' ? 'Diajukan' : t.status); // pengajuan layanan TI memakai kata "Diajukan"
 const judul = (h, p) => `<div><h1>${h}</h1><p class="lead">${p}</p></div>`;
 const hariIni = () => new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
 
@@ -148,7 +206,7 @@ function beranda() {
     ${angka.map(([n, v, i, g, k]) => `<div class="card"><div class="atas"><span>${n}</span><span class="ikon" style="${g}">${ikon(i)}</span></div><p><strong>${v}</strong><span class="sub">${k}</span></p></div>`).join('')}
   </section>
   <div class="belah">
-    <section class="card kotak"><div><h3>Laporan per Jenis Gangguan</h3><p class="sub">Distribusi dari ${tiket.length} tiket aktif dan selesai di Laboratorium F4191</p></div>
+    <section class="card kotak"><div><h3>Laporan per Jenis Gangguan</h3><p class="sub">Distribusi dari ${tiket.filter(t => !t.ti).length} tiket gangguan aktif dan selesai di Laboratorium F4191</p></div>
       <div class="grafik">${grafik.map(([n, v, w]) => `<div><p><span>${n}</span><b>${v}</b></p><i><u style="width:${v / maks * 100}%;background:${w}"></u></i></div>`).join('')}</div>
     </section>
     <section class="card kotak"><div><h3>Denah Kondisi PC (F4191)</h3><p class="sub">Klik kotak PC untuk melihat detail atau melapor gangguan</p>
@@ -159,29 +217,57 @@ function beranda() {
   <section class="stack">
     <div class="row tengah"><h2>Laporan Terbaru</h2><a class="tautan" href="#tiket">Lihat Semua Tiket ${ikon('arrow_forward')}</a></div>
     <div class="card tabel"><table>
-      <thead><tr><th style="width:21.3%">Nomor Laporan</th><th style="width:14.7%">Nomor PC</th><th style="width:36.5%">Jenis Gangguan</th><th>Status</th></tr></thead>
-      <tbody>${terbaru.map(t => `<tr><td class="kode"><a class="tautan" href="#tangani-${t.no}">${kode(t.no)}</a></td><td class="tebal">${t.pc}</td><td>${t.jenis}</td><td>${tag(t.status)}</td></tr>`).join('')}</tbody>
+      <thead><tr><th style="width:21.3%">Nomor Laporan</th><th style="width:14.7%">Nomor PC</th><th style="width:36.5%">Gangguan / Layanan</th><th>Status</th></tr></thead>
+      <tbody>${terbaru.map(t => `<tr><td class="kode"><a class="tautan" href="#tangani-${t.no}">${kode(t.no)}</a></td><td class="tebal">${t.pc}</td><td>${t.jenis}</td><td>${statusTiket(t)}</td></tr>`).join('')}</tbody>
     </table></div>
   </section>`;
 }
 
 function daftarLayanan() {
-  app.innerHTML = judul('Manajemen Layanan', 'Pilih jenis gangguan komputer yang terjadi di Laboratorium F4191 untuk melihat alur penanganan atau langsung melapor.') +
-  `<section class="grid">${Object.entries(layanan).map(([id, l]) => `
+  const kategori = ['Semua', 'Gangguan Komputer', 'Akun', 'Jaringan', 'Komunikasi', 'Fasilitas'];
+  const daftar = [
+    ...Object.entries(layanan).map(([id, l]) => ({ ...l, id, kategori: 'Gangguan Komputer', aksi: 'Laporkan', href: '#lapor-' + id })),
+    ...Object.entries(layananTI).map(([id, l]) => ({ ...l, id, aksi: 'Ajukan', href: '#ajukan-' + id }))
+  ];
+  app.innerHTML = judul('Manajemen Layanan', 'Pilih gangguan komputer Laboratorium F4191 yang ingin dilaporkan atau layanan TI yang ingin diajukan.') + `
+  <div class="row tengah"><div class="chips">${kategori.map(k => `<button class="chip" aria-pressed="${k === filterLayanan}">${k}</button>`).join('')}</div><p class="sub" id="jumlah" aria-live="polite"></p></div>
+  <section class="grid" id="katalog"></section>`;
+  const isi = () => {
+    const tampil = daftar.filter(l => filterLayanan === 'Semua' || l.kategori === filterLayanan);
+    $('#katalog').innerHTML = tampil.map(l => `
     <article class="card svc">
-      <div><span class="ikon">${ikon(l.ikon)}</span><h3>${l.nama}</h3><p>${l.ringkas}</p></div>
-      <div class="kaki"><a class="tautan" href="#detail-${id}" aria-label="Lihat detail ${l.nama}">Lihat Detail</a><a class="btn kecil" href="#lapor-${id}" aria-label="Laporkan ${l.nama}">Laporkan</a></div>
-    </article>`).join('')}</section>`;
+      <div><div class="row" style="align-items:flex-start;flex-wrap:nowrap"><span class="ikon">${ikon(l.ikon)}</span><span class="pill">${l.kategori}</span></div><h3>${l.nama}</h3><p>${l.ringkas}</p><p class="sla">SLA: ${l.sla}</p></div>
+      <div class="kaki"><a class="tautan" href="#detail-${l.id}" aria-label="Lihat detail ${l.nama}">Lihat Detail</a><a class="btn kecil" href="${l.href}" aria-label="${l.aksi} ${l.nama}">${l.aksi}</a></div>
+    </article>`).join('');
+    $('#jumlah').textContent = `Menampilkan ${tampil.length} layanan`;
+  };
+  semua('.chip').forEach(b => b.onclick = () => {
+    filterLayanan = b.textContent;
+    semua('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+    isi();
+  });
+  isi();
 }
 
 function detailLayanan(id) {
-  const l = layanan[id];
-  const alur = [
+  const ti = !!layananTI[id];
+  const l = ti ? layananTI[id] : layanan[id];
+  const href = (ti ? '#ajukan-' : '#lapor-') + id;
+  const aksi = ti ? 'Ajukan Layanan' : 'Laporkan';
+  const syarat = l.syarat || ['Pelapor adalah mahasiswa atau dosen pengguna Laboratorium F4191.', 'Mengetahui nomor PC yang mengalami gangguan (PC-01 sampai PC-20).', 'Memilih jenis gangguan dan kondisi yang terjadi pada komputer.'];
+  const alur = ti ? [
+    ['Isi Formulir Pengajuan', `Klik tombol Ajukan Layanan, lengkapi data diri (nama, NIM/NIP, email kontak)${l.berkas ? ', dan unggah bukti identitas' : ' dan pilih kebutuhan Anda'}.`],
+    ['Verifikasi oleh Tim TI', 'Petugas memeriksa data dan persyaratan, lalu memprosesnya sesuai SLA yang berlaku.'],
+    id === 'email' ? ['Terima Kredensial &amp; Aktivasi', 'Detail akun dan kata sandi sementara dikirimkan ke email kontak Anda serta status tiket berubah menjadi Selesai.'] : ['Layanan Selesai', 'Anda dihubungi melalui email kontak dan status tiket berubah menjadi Selesai.']
+  ] : [
     ['Dilaporkan', 'Mahasiswa atau dosen mengisi formulir Lapor Gangguan dengan nomor PC dan keterangan kondisi.'],
     ['Diperiksa', `Asisten laboratorium memeriksa awal kondisi ${l.periksa}.`],
     ['Ditangani atau Diteruskan ke Teknisi', 'Jika kendala ringan langsung ditangani asisten; bila memerlukan perbaikan lanjutan diteruskan ke Staf / Teknisi.'],
     ['Diuji &amp; Selesai', 'Komputer diuji ulang hingga berfungsi normal, kemudian dicatat ke dalam Riwayat PC.']
   ];
+  const info = ti
+    ? [['Pengguna', 'Mahasiswa, Dosen, Staf'], ['Target SLA', `Maksimal ${l.sla}`], ['Biaya', 'Gratis (Fasilitas Kampus)'], ['Penanggung Jawab', l.pj || 'Direktorat Sistem &amp; Teknologi Informasi']]
+    : [['Pengguna', 'Mahasiswa, Dosen'], ['Target SLA', `Maksimal ${l.sla}`], ['Penanggung Jawab', 'PJ Laboratorium']];
   const pihak = [
     ['Pelapor', 'Mahasiswa / Dosen melaporkan gangguan yang ditemukan.'],
     ['Pemeriksaan Awal', 'Asisten Laboratorium menerima laporan dan memeriksa awal.'],
@@ -191,24 +277,30 @@ function detailLayanan(id) {
   app.innerHTML = `
   <a class="tautan kembali" style="margin-bottom:4px" href="#layanan">${ikon('arrow_back')}Kembali ke Daftar Layanan</a>
   <section class="card kepala">
-    <div><span class="ikon besar">${ikon(l.ikon)}</span><span><span class="pill">Laboratorium F4191</span><h1>${l.nama}</h1><p class="lead">${l.judul}</p></span></div>
-    <a class="btn" href="#lapor-${id}">Laporkan ${ikon('arrow_forward')}</a>
+    <div><span class="ikon besar">${ikon(l.ikon)}</span><span><span class="chips"><span class="pill">${ti ? l.kategori : 'Laboratorium F4191'}</span><span class="tag selesai">Layanan Aktif</span></span><h1>${l.nama}</h1><p class="lead">${l.judul || l.ringkas}</p></span></div>
+    <a class="btn" href="${href}">${aksi} ${ikon('arrow_forward')}</a>
   </section>
   <div class="dua-kolom">
     <div class="stack" style="gap:24px">
-      <section class="card kotak"><h3>Deskripsi Gangguan</h3><p class="sub">${l.deskripsi}</p></section>
-      <section class="card kotak"><h3>Alur Penanganan</h3><ol>${alur.map(([a, b], i) => `<li><i>${i + 1}</i><div><b>${a}</b><span>${b}</span></div></li>`).join('')}</ol></section>
+      <section class="card kotak"><h3>${ti ? 'Deskripsi Layanan' : 'Deskripsi Gangguan'}</h3><p class="sub">${l.deskripsi || l.ringkas}</p></section>
+      <section class="card kotak"><h3>${ti ? 'Syarat Pengajuan' : 'Syarat Pelaporan'}</h3><ul class="syarat">${syarat.map(x => `<li>${ikon('check_circle')}${x}</li>`).join('')}</ul></section>
+      <section class="card kotak"><h3>${ti ? 'Langkah Pengajuan' : 'Alur Penanganan'}</h3><ol>${alur.map(([a, b], i) => `<li><i>${i + 1}</i><div><b>${a}</b><span>${b}</span></div></li>`).join('')}</ol></section>
     </div>
-    <aside class="card kotak" style="gap:24px"><h3>Pihak yang Terlibat</h3>
-      <dl class="hijau">${pihak.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
-      <a class="btn" href="#lapor-${id}">Laporkan</a></aside>
+    <div class="stack" style="gap:24px">
+      <aside class="card kotak" style="gap:24px"><h3>Informasi Layanan</h3>
+        <dl class="tebal-dd">${info.map(([a, b]) => `<div><dt>${a}</dt><dd${a === 'Target SLA' ? ' style="color:var(--pistachio-tua)"' : ''}>${b}</dd></div>`).join('')}</dl>
+        <a class="btn" href="${href}">${aksi}</a></aside>
+      ${ti ? '' : `<aside class="card kotak" style="gap:24px"><h3>Pihak yang Terlibat</h3><dl class="hijau">${pihak.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></aside>`}
+    </div>
   </div>`;
 }
 
 // Formulir 3 langkah. "id" bisa berupa jenis gangguan (daya, cpu, ...) atau nomor PC (PC04).
-function lapor(id = '') {
+function lapor(id = '', ti = false) {
+  const daftar = ti ? layananTI : layanan; // ti = pengajuan layanan TI, selain itu laporan gangguan
+  const wajibBerkas = () => ti && isi.jenis && daftar[isi.jenis].berkas;
   const pcAwal = id.replace(/^PC(\d\d)$/, 'PC-$1');
-  const isi = { nama: '', peran: 'Mahasiswa', pc: DAFTAR_PC.includes(pcAwal) ? pcAwal : '', jenis: layanan[id] ? id : '', gejala: [], lainnya: false, teksLain: '', catatan: '' };
+  const isi = { nama: '', nim: '', email: '', berkas: null, peran: 'Mahasiswa', pc: DAFTAR_PC.includes(pcAwal) ? pcAwal : '', jenis: daftar[id] ? id : '', gejala: [], lainnya: false, teksLain: '', catatan: '' };
   let langkah = 1;
   const salah = {};
   const wajib = '<em>*</em>';
@@ -218,27 +310,33 @@ function lapor(id = '') {
   const daftarGejala = () => [...isi.gejala, ...(isi.lainnya ? ['Lainnya: ' + isi.teksLain.trim()] : [])];
 
   const isiLangkah = {
-    1: () => `<div class="row tengah"><h3>1. Data Pelapor &amp; Unit PC</h3><span class="salah">* wajib diisi</span></div>
+    1: () => `<div class="row tengah"><h3>1. ${ti ? 'Data Pemohon' : 'Data Pelapor &amp; Unit PC'}</h3><span class="salah">* wajib diisi</span></div>
       <div class="pasang">
-        <div class="f"><label for="nama">Nama Pelapor ${wajib}</label><input id="nama" maxlength="80" value="${aman(isi.nama)}" placeholder="Contoh: Mahasiswa Kelompok 3">${pesan('nama')}</div>
-        <div class="grup" role="radiogroup" aria-labelledby="l-peran"><span class="label" id="l-peran">Peran ${wajib}</span><div class="peran">${['Mahasiswa', 'Dosen'].map(x => radio('peran', x, `${x}<span class="tanda">${ikon('check_circle')}</span>`, '')).join('')}</div></div>
+        <div class="f"><label for="nama">${ti ? 'Nama Pemohon' : 'Nama Pelapor'} ${wajib}</label><input id="nama" maxlength="80" value="${aman(isi.nama)}" placeholder="Contoh: Mahasiswa Kelompok 3">${pesan('nama')}</div>
+        <div class="grup" role="radiogroup" aria-labelledby="l-peran"><span class="label" id="l-peran">Peran ${wajib}</span><div class="peran${ti ? ' tiga' : ''}">${(ti ? ['Mahasiswa', 'Dosen', 'Staf'] : ['Mahasiswa', 'Dosen']).map(x => radio('peran', x, `${x}<span class="tanda">${ikon('check_circle')}</span>`, '')).join('')}</div></div>
       </div>
-      <div class="grup" role="radiogroup" aria-labelledby="l-pc"><span class="label" id="l-pc">Nomor PC ${wajib}</span><div class="pilih-pc">${DAFTAR_PC.map(x => radio('pc', x, x, 'pc')).join('')}</div>${pesan('pc')}</div>`,
-    2: () => `<div class="row tengah"><h3>2. Jenis Gangguan</h3><span class="salah">* wajib diisi</span></div>
-      <div class="grup" role="radiogroup" aria-labelledby="l-jenis"><span class="label" id="l-jenis">Pilih gangguan ${wajib}</span><div class="pilih-jenis">${Object.entries(layanan).map(([k, l]) => radio('jenis', k, `<span class="ikon">${ikon(l.ikon)}</span>${l.nama}<span class="tanda">${ikon('check_circle')}</span>`, 'jenis')).join('')}</div>${pesan('jenis')}</div>
-      ${isi.jenis ? `<div class="grup" role="group" aria-labelledby="l-gejala"><span class="label" id="l-gejala">Apa yang terjadi? ${wajib} <span class="sub" style="font-weight:400">(boleh lebih dari satu)</span></span><div class="pilih-gejala">${layanan[isi.jenis].gejala.map(g => cek(g, isi.gejala.includes(g), 'data-gejala')).join('')}${cek('Lainnya', isi.lainnya, 'data-lain')}</div>
-      ${isi.lainnya ? `<div class="f"><input id="teksLain" maxlength="150" aria-label="Gangguan lainnya" value="${aman(isi.teksLain)}" placeholder="Tuliskan singkat gangguan lainnya..."></div>` : ''}${pesan('gejala')}</div>` : ''}`,
-    3: () => `<div class="row tengah"><h3>3. Konfirmasi Laporan</h3></div>
-      <dl class="ringkas">${[['Nama Pelapor', aman(isi.nama)], ['Peran', isi.peran], ['Nomor PC', isi.pc], ['Jenis Gangguan', layanan[isi.jenis].nama], ['Yang Terjadi', aman(daftarGejala().join(', '))]].map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
+      ${ti ? `<div class="pasang">
+        <div class="f"><label for="nim">NIM / NIP ${wajib}</label><input id="nim" maxlength="30" inputmode="numeric" value="${aman(isi.nim)}" placeholder="Contoh: 2306198421">${pesan('nim')}</div>
+        <div class="f"><label for="email">Email Kontak (pribadi) ${wajib}</label><input id="email" type="email" maxlength="100" value="${aman(isi.email)}" placeholder="nadia.putri@gmail.com">${pesan('email')}</div>
+      </div>` : `<div class="grup" role="radiogroup" aria-labelledby="l-pc"><span class="label" id="l-pc">Nomor PC ${wajib}</span><div class="pilih-pc">${DAFTAR_PC.map(x => radio('pc', x, x, 'pc')).join('')}</div>${pesan('pc')}</div>`}`,
+    2: () => `<div class="row tengah"><h3>2. ${ti ? 'Pilih Layanan' : 'Jenis Gangguan'}</h3><span class="salah">* wajib diisi</span></div>
+      <div class="grup" role="radiogroup" aria-labelledby="l-jenis"><span class="label" id="l-jenis">${ti ? 'Layanan' : 'Pilih gangguan'} ${wajib}</span><div class="pilih-jenis">${Object.entries(daftar).map(([k, l]) => radio('jenis', k, `<span class="ikon">${ikon(l.ikon)}</span>${l.nama}<span class="tanda">${ikon('check_circle')}</span>`, 'jenis')).join('')}</div>${pesan('jenis')}</div>
+      ${isi.jenis ? `<div class="grup" role="group" aria-labelledby="l-gejala"><span class="label" id="l-gejala">${ti ? 'Apa kebutuhan Anda?' : 'Apa yang terjadi?'} ${wajib} <span class="sub" style="font-weight:400">(boleh lebih dari satu)</span></span><div class="pilih-gejala">${daftar[isi.jenis].gejala.map(g => cek(g, isi.gejala.includes(g), 'data-gejala')).join('')}${cek('Lainnya', isi.lainnya, 'data-lain')}</div>
+      ${isi.lainnya ? `<div class="f"><input id="teksLain" maxlength="150" aria-label="Keterangan lainnya" value="${aman(isi.teksLain)}" placeholder="Tuliskan singkat keterangan lainnya..."></div>` : ''}${pesan('gejala')}</div>` : ''}
+      ${wajibBerkas() ? `<div class="f"><span class="label" id="l-berkas">Unggah KTM / Kartu Pegawai ${wajib}</span><div class="unggah">${ikon('upload_file')}<b id="nama-berkas">${isi.berkas ? aman(isi.berkas.name) : 'Pilih berkas KTM atau Kartu Pegawai yang masih berlaku'}</b><span class="sub">Format PDF, JPG, atau PNG (maks. 5 MB)</span><input type="file" id="berkas" accept=".pdf,.jpg,.jpeg,.png" aria-labelledby="l-berkas nama-berkas"></div>${pesan('berkas')}</div>` : ''}`,
+    3: () => `<div class="row tengah"><h3>3. Konfirmasi ${ti ? 'Pengajuan' : 'Laporan'}</h3></div>
+      <dl class="ringkas">${(ti
+        ? [['Nama Pemohon', aman(isi.nama)], ['Peran', isi.peran], ['NIM / NIP', aman(isi.nim)], ['Email Kontak', aman(isi.email)], ['Layanan', daftar[isi.jenis].nama], ['Kebutuhan', aman(daftarGejala().join(', '))], ...(wajibBerkas() ? [['Lampiran', aman(isi.berkas.name)]] : []), ['Target SLA', `Maksimal ${daftar[isi.jenis].sla}`]]
+        : [['Nama Pelapor', aman(isi.nama)], ['Peran', isi.peran], ['Nomor PC', isi.pc], ['Jenis Gangguan', daftar[isi.jenis].nama], ['Yang Terjadi', aman(daftarGejala().join(', '))], ['Target SLA', `Maksimal ${daftar[isi.jenis].sla}`]]).map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
       <div class="f"><label for="catatan">Catatan Tambahan <span class="sub" style="font-weight:400">(opsional)</span></label><textarea class="pendek" id="catatan" maxlength="500" placeholder="Tambahkan catatan jika perlu...">${aman(isi.catatan)}</textarea></div>`
   };
 
   function gambar(fokus) {
     app.innerHTML = `<div class="sempit">
-    ${judul('Lapor Gangguan Komputer', 'Laporkan kendala komputer di Laboratorium F4191 dalam 3 langkah mudah.')}
-    <ol class="card progres" aria-label="Progres pelaporan">${['Data', 'Gangguan', 'Konfirmasi'].map((n, i) => `<li class="${i + 1 < langkah ? 'lewat' : i + 1 === langkah ? 'kini' : ''}"${i + 1 === langkah ? ' aria-current="step"' : ''}><i>${i + 1 < langkah ? ikon('check') : i + 1}</i><div><small>Langkah ${i + 1}</small><b>${n}</b></div></li>`).join('')}</ol>
+    ${ti ? judul('Formulir Pengajuan Layanan', 'Ajukan layanan TI kampus dalam 3 langkah mudah.') : judul('Lapor Gangguan Komputer', 'Laporkan kendala komputer di Laboratorium F4191 dalam 3 langkah mudah.')}
+    <ol class="card progres" aria-label="Progres pelaporan">${['Data', ti ? 'Layanan' : 'Gangguan', 'Konfirmasi'].map((n, i) => `<li class="${i + 1 < langkah ? 'lewat' : i + 1 === langkah ? 'kini' : ''}"${i + 1 === langkah ? ' aria-current="step"' : ''}><i>${i + 1 < langkah ? ikon('check') : i + 1}</i><div><small>Langkah ${i + 1}</small><b>${n}</b></div></li>`).join('')}</ol>
     <form class="card" novalidate>${isiLangkah[langkah]()}
-      <div class="kaki-form">${langkah === 1 ? '<a class="btn ghost" href="#layanan">Batal</a>' : `<button type="button" class="btn ghost" id="mundur">Kembali</button>`}<button class="btn">${langkah === 3 ? ikon('send') + 'Kirim Laporan' : 'Lanjut' + ikon('arrow_forward')}</button></div>
+      <div class="kaki-form">${langkah === 1 ? '<a class="btn ghost" href="#layanan">Batal</a>' : `<button type="button" class="btn ghost" id="mundur">Kembali</button>`}<button class="btn">${langkah === 3 ? ikon('send') + (ti ? 'Kirim Pengajuan' : 'Kirim Laporan') : 'Lanjut' + ikon('arrow_forward')}</button></div>
     </form></div>`;
     pasang();
     const el = fokus && $(fokus);
@@ -248,7 +346,7 @@ function lapor(id = '') {
   const pindah = n => { langkah = n; Object.keys(salah).forEach(k => delete salah[k]); gambar(); scrollTo(0, 0); };
 
   function pasang() {
-    ['nama', 'teksLain', 'catatan'].forEach(k => { const el = $('#' + k); if (el) el.oninput = () => { isi[k] = el.value; hapusSalah(k === 'teksLain' ? 'gejala' : k); }; });
+    ['nama', 'nim', 'email', 'teksLain', 'catatan'].forEach(k => { const el = $('#' + k); if (el) el.oninput = () => { isi[k] = el.value; hapusSalah(k === 'teksLain' ? 'gejala' : k); }; });
     semua('[name=peran],[name=pc]').forEach(r => r.onchange = () => { isi[r.name] = r.value; hapusSalah(r.name); });
     semua('[name=jenis]').forEach(r => r.onchange = () => {
       Object.assign(isi, { jenis: r.value, gejala: [], lainnya: false, teksLain: '' });
@@ -258,44 +356,55 @@ function lapor(id = '') {
     semua('[data-gejala]').forEach(c => c.onchange = () => { isi.gejala = semua('[data-gejala]:checked').map(x => x.value); hapusSalah('gejala'); });
     const lain = $('[data-lain]');
     if (lain) lain.onchange = () => { isi.lainnya = lain.checked; delete salah.gejala; gambar(lain.checked ? '#teksLain' : '[data-lain]'); };
+    if ($('#berkas')) $('#berkas').onchange = e => { const b = e.target.files[0]; if (b) { isi.berkas = b; $('#nama-berkas').textContent = b.name; hapusSalah('berkas'); } };
     if ($('#mundur')) $('#mundur').onclick = () => pindah(langkah - 1);
     $('form').onsubmit = e => { e.preventDefault(); lanjut(); };
   }
 
   function lanjut() {
     if (langkah === 1) {
-      if (!isi.nama.trim()) salah.nama = 'Nama pelapor wajib diisi.';
-      if (!isi.pc) salah.pc = 'Pilih nomor PC terlebih dahulu.';
-      if (salah.nama || salah.pc) return gambar(salah.nama ? '#nama' : '[name=pc]');
+      if (!isi.nama.trim()) salah.nama = `Nama ${ti ? 'pemohon' : 'pelapor'} wajib diisi.`;
+      if (!ti && !isi.pc) salah.pc = 'Pilih nomor PC terlebih dahulu.';
+      if (ti && !isi.nim.trim()) salah.nim = 'NIM / NIP wajib diisi.';
+      if (ti && !/^\S+@\S+\.\S+$/.test(isi.email.trim())) salah.email = isi.email.trim() ? 'Format email belum benar.' : 'Email kontak wajib diisi.';
+      const pertama = ['nama', 'nim', 'email', 'pc'].find(k => salah[k]);
+      if (pertama) return gambar(pertama === 'pc' ? '[name=pc]' : '#' + pertama);
       return pindah(2);
     }
     if (langkah === 2) {
-      if (!isi.jenis) { salah.jenis = 'Pilih jenis gangguan terlebih dahulu.'; return gambar('[name=jenis]'); }
-      if (!isi.gejala.length && !isi.lainnya) { salah.gejala = 'Pilih minimal satu kondisi yang terjadi.'; return gambar('[data-gejala]'); }
-      if (isi.lainnya && !isi.teksLain.trim()) { salah.gejala = 'Tuliskan gangguan lainnya.'; return gambar('#teksLain'); }
+      if (!isi.jenis) { salah.jenis = `Pilih ${ti ? 'layanan' : 'jenis gangguan'} terlebih dahulu.`; return gambar('[name=jenis]'); }
+      if (!isi.gejala.length && !isi.lainnya) { salah.gejala = `Pilih minimal satu ${ti ? 'kebutuhan' : 'kondisi yang terjadi'}.`; return gambar('[data-gejala]'); }
+      if (isi.lainnya && !isi.teksLain.trim()) { salah.gejala = 'Tuliskan keterangan lainnya.'; return gambar('#teksLain'); }
+      if (wajibBerkas()) {
+        const b = isi.berkas;
+        if (!b) salah.berkas = 'KTM atau Kartu Pegawai wajib diunggah.';
+        else if (!/\.(pdf|jpe?g|png)$/i.test(b.name)) salah.berkas = 'Gunakan berkas PDF, JPG, atau PNG.';
+        else if (b.size > 5 * 1024 * 1024) salah.berkas = 'Ukuran berkas melebihi 5 MB.';
+        if (salah.berkas) return gambar('#berkas');
+      }
       return pindah(3);
     }
     const no = nomorBaru++;
     const catatan = isi.catatan.trim();
-    tiket.unshift({ no, pc: isi.pc, jenis: layanan[isi.jenis].nama, tgl: hariIni(), status: 'Dilaporkan', pelapor: `${isi.nama.trim()} (${isi.peran})`, ket: daftarGejala().join(', ') + '.' + (catatan ? ' Catatan: ' + catatan : ''), cek: [], tindakan: '', hasil: '' });
+    tiket.unshift({ no, ti, pc: ti ? '–' : isi.pc, jenis: daftar[isi.jenis].nama, tgl: hariIni(), status: 'Dilaporkan', pelapor: `${isi.nama.trim()} (${isi.peran})`, ket: daftarGejala().join(', ') + '.' + (catatan ? ' Catatan: ' + catatan : ''), cek: [], tindakan: '', hasil: '' });
     filterStatus = 'Semua';
-    popup({ judul: 'Laporan berhasil dikirim', teks: 'Nomor laporan Anda', nomor: kode(no), utama: ['Lihat Tiket', '#tiket'], kedua: ['Kembali ke Beranda', '#beranda'] });
+    popup({ judul: ti ? 'Pengajuan berhasil dikirim' : 'Laporan berhasil dikirim', teks: `Akan diproses maksimal ${daftar[isi.jenis].sla}. Nomor tiket Anda:`, nomor: kode(no), utama: ['Lihat Tiket', '#tiket'], kedua: ['Kembali ke Beranda', '#beranda'] });
   }
   gambar();
 }
 
 function daftarTiket() {
   app.innerHTML = `
-  <div class="row">${judul('Daftar Tiket Gangguan', 'Pantau status penanganan setiap laporan gangguan komputer di Laboratorium F4191.')}<a class="btn" href="#lapor">${ikon('add')}Lapor Gangguan Baru</a></div>
-  <div class="row tengah"><div class="chips">${['Semua', ...STATUS].map(s => `<button class="chip" aria-pressed="${s === filterStatus}">${s}</button>`).join('')}</div><p class="sub" id="jumlah" aria-live="polite"></p></div>
-  <div class="card tabel"><table><thead><tr><th>Nomor Laporan</th><th>Nomor PC</th><th>Jenis Gangguan</th><th>Tanggal</th><th>Status</th><th>Aksi</th></tr></thead><tbody></tbody></table></div>`;
+  <div class="row">${judul('Daftar Tiket', 'Pantau status laporan gangguan komputer Laboratorium F4191 dan pengajuan layanan TI.')}<a class="btn" href="#lapor">${ikon('add')}Lapor Gangguan Baru</a></div>
+  <div class="row tengah"><div class="chips">${['Semua', ...STATUS].map(s => `<button class="chip" data-status="${s}" aria-pressed="${s === filterStatus}">${s === 'Dilaporkan' ? 'Dilaporkan / Diajukan' : s}</button>`).join('')}</div><p class="sub" id="jumlah" aria-live="polite"></p></div>
+  <div class="card tabel"><table><thead><tr><th>Nomor Laporan</th><th>Nomor PC</th><th>Gangguan / Layanan</th><th>Tanggal</th><th>Status</th><th>Aksi</th></tr></thead><tbody></tbody></table></div>`;
   const isi = () => {
     const t = tiket.filter(t => filterStatus === 'Semua' || t.status === filterStatus);
-    $('tbody').innerHTML = t.map(t => `<tr><td class="kode">${kode(t.no)}</td><td class="tebal">${t.pc}</td><td>${t.jenis}</td><td>${t.tgl}</td><td>${tag(t.status)}</td><td><a class="tautan" href="#tangani-${t.no}" aria-label="Buka ${kode(t.no)}">${['Dilaporkan', 'Diperiksa'].includes(t.status) ? 'Tangani' : 'Detail'}</a></td></tr>`).join('') || '<tr><td colspan="6">Belum ada laporan dengan status ini.</td></tr>';
-    $('#jumlah').textContent = `Menampilkan ${t.length} laporan`;
+    $('tbody').innerHTML = t.map(t => `<tr><td class="kode">${kode(t.no)}</td><td class="tebal">${t.pc}</td><td>${t.jenis}</td><td>${t.tgl}</td><td>${statusTiket(t)}</td><td><a class="tautan" href="#tangani-${t.no}" aria-label="Buka ${kode(t.no)}">${['Dilaporkan', 'Diperiksa'].includes(t.status) ? 'Tangani' : 'Detail'}</a></td></tr>`).join('') || '<tr><td colspan="6">Belum ada laporan dengan status ini.</td></tr>';
+    $('#jumlah').textContent = `Menampilkan ${t.length} tiket`;
   };
   semua('.chip').forEach(b => b.onclick = () => {
-    filterStatus = b.textContent;
+    filterStatus = b.dataset.status;
     semua('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
     isi();
   });
@@ -307,7 +416,7 @@ function garisWaktu(t) {
   return STATUS.map((s, i) => {
     const dilewati = i < kini && s === 'Diteruskan ke Teknisi' && !t.teknisi;
     const k = dilewati ? 'dilewati' : i <= kini ? 'lewat' : '';
-    return `<li class="${k}"${i === kini ? ' aria-current="step"' : ''}><i>${k === 'lewat' ? ikon('check') : i + 1}</i>${s.replace('Diteruskan ke ', '')}</li>`;
+    return `<li class="${k}"${i === kini ? ' aria-current="step"' : ''}><i>${k === 'lewat' ? ikon('check') : i + 1}</i>${t.ti && s === 'Dilaporkan' ? 'Diajukan' : s.replace('Diteruskan ke ', '')}</li>`;
   }).join('');
 }
 
@@ -315,23 +424,24 @@ function penanganan(no) {
   const t = tiket.find(t => t.no === +no);
   if (!t) return daftarTiket();
   const selesai = t.status === 'Selesai';
-  const data = [['Nomor Laporan', `<span style="font:600 14px/20px SourceCode,monospace">${kode(t.no)}</span>`], ['Nomor PC', `<b style="font-weight:600">${t.pc}</b>`], ['Jenis Gangguan', `<b style="font-weight:600">${t.jenis}</b>`], ['Pelapor', aman(t.pelapor)], ['Tanggal', t.tgl], ['Keterangan', aman(t.ket)]];
+  const data = [['Nomor Laporan', `<span style="font:600 14px/20px SourceCode,monospace">${kode(t.no)}</span>`], ...(t.ti ? [] : [['Nomor PC', `<b style="font-weight:600">${t.pc}</b>`]]), [t.ti ? 'Layanan' : 'Jenis Gangguan', `<b style="font-weight:600">${t.jenis}</b>`], ['Target SLA', `<b style="font-weight:600;color:var(--pistachio-tua)">Maksimal ${cariLayanan(t.jenis).sla}</b>`], [t.ti ? 'Pemohon' : 'Pelapor', aman(t.pelapor)], ['Tanggal', t.tgl], ['Keterangan', aman(t.ket)]];
   app.innerHTML = `
-  <div class="row tengah"><a class="tautan kembali" style="align-self:center" href="#tiket">${ikon('arrow_back')}Kembali ke Daftar Tiket</a><span id="status" aria-live="polite">${tag(t.status)}</span></div>
+  <div class="row tengah"><a class="tautan kembali" style="align-self:center" href="#tiket">${ikon('arrow_back')}Kembali ke Daftar Tiket</a><span id="status" aria-live="polite">${statusTiket(t)}</span></div>
   <ol class="card garis-waktu" id="waktu" aria-label="Garis waktu status">${garisWaktu(t)}</ol>
   <div class="dua-kolom balik">
     <aside class="card kotak" style="gap:24px"><h3>Data Laporan</h3><dl>${data.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></aside>
     <section class="card kotak"><fieldset${selesai ? ' disabled' : ''}>
-      <div class="stack"><h3>Checklist Pemeriksaan Awal</h3><div class="periksa">${PERIKSA.map(p => `<label><input type="checkbox" value="${p}"${t.cek.includes(p) ? ' checked' : ''}>${p}</label>`).join('')}</div></div>
-      <div class="f"><label for="tindakan">Tindakan Perbaikan</label><textarea class="pendek" id="tindakan" maxlength="500" placeholder="Tuliskan tindakan yang dilakukan...">${aman(t.tindakan)}</textarea><span class="salah" id="e-tindakan"></span></div>
+      <div class="stack"><h3>Checklist Pemeriksaan Awal</h3><div class="periksa">${(t.ti ? PERIKSA_TI : PERIKSA).map(p => `<label><input type="checkbox" value="${p}"${t.cek.includes(p) ? ' checked' : ''}>${p}</label>`).join('')}</div></div>
+      <div class="f"><label for="tindakan">${t.ti ? 'Tindakan' : 'Tindakan Perbaikan'}</label><textarea class="pendek" id="tindakan" maxlength="500" placeholder="Tuliskan tindakan yang dilakukan...">${aman(t.tindakan)}</textarea><span class="salah" id="e-tindakan"></span></div>
       <div class="f"><span class="label" id="lh">Hasil Pengujian</span><div class="hasil" role="radiogroup" aria-labelledby="lh">${['Berfungsi', 'Belum Berfungsi'].map(h => `<label><input type="radio" name="hasil" value="${h}"${t.hasil === h ? ' checked' : ''}>${h}</label>`).join('')}</div><span class="salah" id="e-hasil"></span></div>
       ${selesai ? '' : `<div class="kaki-form" style="padding-top:24px"><button class="btn emas" id="teruskan"${t.status === 'Diteruskan ke Teknisi' ? ' hidden' : ''}>${ikon('forward_to_inbox')}Teruskan ke Teknisi</button><button class="btn" id="selesaikan" style="margin-left:auto">${ikon('check_circle')}Selesaikan</button></div>`}
     </fieldset></section>
   </div>`;
   if (selesai) return;
 
+  const subjek = t.ti ? t.jenis : t.pc;
   let olehTeknisi = t.teknisi || t.status === 'Diteruskan ke Teknisi';
-  const ubah = s => { t.status = s; $('#status').innerHTML = tag(s); $('#waktu').innerHTML = garisWaktu(t); $('#teruskan').hidden = s === 'Diteruskan ke Teknisi'; };
+  const ubah = s => { t.status = s; $('#status').innerHTML = statusTiket(t); $('#waktu').innerHTML = garisWaktu(t); $('#teruskan').hidden = s === 'Diteruskan ke Teknisi'; };
   semua('.periksa input').forEach(c => c.onchange = () => { t.cek = semua('.periksa input:checked').map(x => x.value); if (t.status === 'Dilaporkan') ubah('Diperiksa'); });
   $('#tindakan').oninput = e => { t.tindakan = e.target.value; $('#e-tindakan').textContent = ''; if (['Dilaporkan', 'Diperiksa'].includes(t.status)) ubah('Ditangani'); };
   semua('[name=hasil]').forEach(r => r.onchange = () => { t.hasil = r.value; $('#e-hasil').textContent = ''; ubah('Diuji'); });
@@ -340,21 +450,21 @@ function penanganan(no) {
     t.hasil = '';
     semua('[name=hasil]').forEach(r => { r.checked = false; });
     ubah('Diteruskan ke Teknisi');
-    popup({ judul: 'Diteruskan ke teknisi', teks: `${t.pc} akan ditangani staf atau teknisi.`, nomor: kode(t.no), utama: ['Lihat Daftar Tiket', '#tiket'], kedua: ['Kembali ke Beranda', '#beranda'] });
+    popup({ judul: 'Diteruskan ke teknisi', teks: `${subjek} akan ditangani staf atau teknisi.`, nomor: kode(t.no), utama: ['Lihat Daftar Tiket', '#tiket'], kedua: ['Kembali ke Beranda', '#beranda'] });
   };
   $('#selesaikan').onclick = () => {
     const tindakan = t.tindakan.trim();
-    $('#e-tindakan').textContent = tindakan ? '' : 'Isi tindakan perbaikan terlebih dahulu.';
+    $('#e-tindakan').textContent = tindakan ? '' : 'Isi tindakan terlebih dahulu.';
     $('#e-hasil').textContent = t.hasil ? '' : 'Pilih hasil pengujian terlebih dahulu.';
     if (!tindakan) return $('#tindakan').focus();
     if (!t.hasil) return $('[name=hasil]').focus();
     const berfungsi = t.hasil === 'Berfungsi';
-    riwayat.unshift([t.pc, t.jenis, tindakan, t.hasil, hariIni(), olehTeknisi ? 'Staf Teknisi' : 'Asisten Lab']);
+    if (!t.ti) riwayat.unshift([t.pc, t.jenis, tindakan, t.hasil, hariIni(), olehTeknisi ? 'Staf Teknisi' : 'Asisten Lab']);
     if (berfungsi) t.status = 'Selesai';
     else { t.status = t.teknisi ? 'Diteruskan ke Teknisi' : 'Ditangani'; t.hasil = ''; }
     popup(berfungsi
-      ? { judul: 'Penanganan selesai', teks: `${t.pc} berfungsi dan dapat digunakan kembali.`, nomor: kode(t.no), utama: ['Lihat Riwayat', '#riwayat'], kedua: ['Kembali ke Tiket', '#tiket'] }
-      : { judul: 'Penanganan dilanjutkan', teks: `${t.pc} belum berfungsi. Hasil uji sudah dicatat di Riwayat.`, nomor: kode(t.no), utama: ['Kembali ke Tiket', '#tiket'], kedua: ['Lihat Riwayat', '#riwayat'] });
+      ? { judul: 'Penanganan selesai', teks: t.ti ? `Layanan ${t.jenis} sudah selesai diproses.` : `${t.pc} berfungsi dan dapat digunakan kembali.`, nomor: kode(t.no), utama: t.ti ? ['Kembali ke Tiket', '#tiket'] : ['Lihat Riwayat', '#riwayat'], kedua: t.ti ? ['Kembali ke Beranda', '#beranda'] : ['Kembali ke Tiket', '#tiket'] }
+      : { judul: 'Penanganan dilanjutkan', teks: t.ti ? `Layanan ${t.jenis} belum berfungsi dan akan diproses kembali.` : `${t.pc} belum berfungsi. Hasil uji sudah dicatat di Riwayat.`, nomor: kode(t.no), utama: ['Kembali ke Tiket', '#tiket'], kedua: t.ti ? ['Kembali ke Beranda', '#beranda'] : ['Lihat Riwayat', '#riwayat'] });
   };
 }
 
@@ -376,7 +486,7 @@ function halamanRiwayat() {
 function informasi() {
   const tabel = (h, lebar, kepala, baris) => `<section class="stack"><h3>${h}</h3><div class="card tabel info"><table><thead><tr><th style="width:${lebar}">${kepala[0]}</th><th>${kepala[1]}</th></tr></thead><tbody>${baris.map(([a, b]) => `<tr><td class="tebal">${a}</td><td>${b}</td></tr>`).join('')}</tbody></table></div></section>`;
   const panah = ikon('arrow_forward');
-  app.innerHTML = judul('Informasi Layanan', 'Latar belakang, tujuan, ruang lingkup, alur layanan, tanggung jawab pihak terkait, dan sumber daya Laboratorium F4191.') + `
+  app.innerHTML = judul('Informasi Layanan', 'Latar belakang, tujuan, ruang lingkup, alur layanan, tanggung jawab pihak terkait, SLA, dan sumber daya Laboratorium F4191.') + `
   <section class="grid tiga">
     <article class="card"><h3>Latar Belakang</h3><p class="sub">Kegiatan praktikum di Laboratorium Komputer F4191 bergantung pada kesiapan perangkat keras dan perangkat lunak. Pencatatan gangguan yang terstruktur memastikan setiap kendala PC tertangani cepat dan terdokumentasi.</p></article>
     <article class="card"><h3>Tujuan</h3><p class="sub">Memudahkan mahasiswa dan dosen melaporkan kerusakan komputer, mempercepat pemeriksaan awal oleh asisten laboratorium, serta menyediakan riwayat penanganan per unit PC.</p></article>
@@ -390,6 +500,7 @@ function informasi() {
     ['Asisten Laboratorium', 'Menerima laporan dan memeriksa awal kondisi monitor, CPU, kabel, serta perangkat terkait.'],
     ['PJ Laboratorium', 'Mengawasi proses penanganan dan berkoordinasi antara asisten laboratorium dengan teknisi.'],
     ['Staf / Teknisi', 'Menangani perbaikan lanjutan pada perangkat keras, jaringan, maupun sistem operasi.']]) +
+  tabel('Target Waktu Layanan (SLA)', '30%', ['Layanan', 'Target Penyelesaian'], Object.values({ ...layanan, ...layananTI }).map(l => [l.nama, `Maksimal ${l.sla}`])) +
   tabel('Sumber Daya', '25.3%', ['Kategori Sumber Daya', 'Daftar Perangkat &amp; Fasilitas'], [
     ['Perangkat Keras', 'PC, CPU, monitor, keyboard, mouse, kabel'],
     ['Sistem Operasi &amp; Perangkat Lunak', 'Windows 10 Pro 22H2, Visual Studio Code, Visual Studio, XAMPP, Google Chrome, Microsoft Edge, Windows Defender'],
@@ -402,8 +513,8 @@ function buka() {
   const [halaman, id] = location.hash.slice(1).split('-');
   if ($('#popup').open) $('#popup').close();
   const rute = {
-    beranda: [beranda], layanan: [daftarLayanan], lapor: [lapor], tiket: [daftarTiket], riwayat: [halamanRiwayat], informasi: [informasi],
-    detail: [layanan[id] ? detailLayanan : daftarLayanan, 'layanan'], tangani: [penanganan, 'tiket']
+    beranda: [beranda], layanan: [daftarLayanan], lapor: [lapor], ajukan: [i => lapor(i, true), 'layanan'], tiket: [daftarTiket], riwayat: [halamanRiwayat], informasi: [informasi],
+    detail: [layanan[id] || layananTI[id] ? detailLayanan : daftarLayanan, 'layanan'], tangani: [penanganan, 'tiket']
   };
   const nama = rute[halaman] ? halaman : 'beranda';
   const [fungsi, menu = nama] = rute[nama];
