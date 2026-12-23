@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manajemen Layanan Lab Komputer F4191</title>
+<meta name="claude:search" content="Prototipe web manajemen layanan Laboratorium Komputer F4191. Pengunjung melihat dashboard, grafik, dan denah kondisi PC, mengirim laporan gangguan dalam tiga langkah, menangani tiket, dan mencari riwayat perbaikan per PC. Bertema cokelat, pistachio, dan emas.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="edge"><div class="wrap">
+  <a class="brand" href="#beranda"><span class="logo" data-icon="desktop_windows"></span><span><b>Lab Komputer F4191</b><small>Manajemen Layanan</small></span></a>
+  <nav aria-label="Navigasi utama">
+    <a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#lapor">Lapor Gangguan</a><a href="#tiket">Tiket</a><a href="#riwayat">Riwayat</a><a href="#informasi">Informasi</a>
+  </nav>
+</div></div></header>
+
+<main><div class="edge"><div class="wrap" id="app"></div></div></main>
+
+<footer><div class="edge"><div class="wrap">
+  <div><b>Manajemen Layanan Laboratorium Komputer F4191</b>Laboratorium Komputer F4191 · Dukungan Praktikum &amp; Perawatan PC</div>
+  <div class="links"><a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#lapor">Lapor Gangguan</a><a href="#tiket">Tiket</a><a href="#riwayat">Riwayat</a><a href="#informasi">Informasi</a></div>
+</div></div></footer>
+
+<dialog id="popup" aria-labelledby="popup-judul">
+  <div class="ok" data-icon="check_circle"></div>
+  <h2 id="popup-judul"></h2>
+  <p class="sub" id="popup-teks"></p>
+  <p class="nomor" id="popup-nomor"></p>
+  <a class="btn" id="popup-utama"></a>
+  <a class="btn ghost" id="popup-kedua"></a>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
