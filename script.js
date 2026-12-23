@@ -127,17 +127,17 @@ const tiket = [
   { no: 41, pc: 'PC-07', jenis: 'Blue Screen', tgl: '23 Des 2026', status: 'Dilaporkan', pelapor: 'Mahasiswa Praktikum', ket: 'Muncul layar biru saat menjalankan Visual Studio pada sesi praktikum pemrograman.', cek: ['Monitor', 'CPU', 'Kabel'], tindakan: 'Pemeriksaan berkas sistem Windows 10 Pro 22H2, pembaruan driver grafis, dan pengecekan suhu CPU.', hasil: '' },
   { no: 40, pc: 'PC-12', jenis: 'Monitor Tidak Menyala', tgl: '22 Des 2026', status: 'Diperiksa', pelapor: 'Mahasiswa Praktikum', ket: 'Layar tetap gelap walaupun CPU menyala.', cek: ['Monitor'], tindakan: '', hasil: '' },
   { no: 39, pc: 'PC-01', jenis: 'Komputer Tidak Dapat Dinyalakan', tgl: '21 Des 2026', status: 'Diteruskan ke Teknisi', teknisi: true, pelapor: 'Dosen Praktikum', ket: 'PC tidak merespons saat tombol daya ditekan.', cek: PERIKSA.slice(), tindakan: 'Pengecekan unit power supply oleh Staf Teknisi.', hasil: '' },
-  { no: 36, pc: 'PC-10', jenis: 'Gangguan CPU', tgl: '21 Des 2026', status: 'Ditangani', pelapor: 'Mahasiswa Praktikum', ket: 'Kipas berisik dan komputer cepat panas.', cek: ['CPU', 'Kabel'], tindakan: 'Pembersihan kipas pendingin.', hasil: '' },
+  { no: 38, pc: 'PC-10', jenis: 'Gangguan CPU', tgl: '21 Des 2026', status: 'Ditangani', pelapor: 'Mahasiswa Praktikum', ket: 'Kipas berisik dan komputer cepat panas.', cek: ['CPU', 'Kabel'], tindakan: 'Pembersihan kipas pendingin.', hasil: '' },
   { no: 37, pc: 'PC-04', jenis: 'Gangguan CPU', tgl: '20 Des 2026', status: 'Diuji', pelapor: 'Mahasiswa Praktikum', ket: 'Kinerja komputer sangat lambat.', cek: PERIKSA.slice(), tindakan: 'Pembersihan kipas dan pemindaian Windows Defender.', hasil: '' },
-  { no: 38, pc: 'PC-15', jenis: 'Perangkat Pendukung', tgl: '19 Des 2026', status: 'Selesai', pelapor: 'Mahasiswa Praktikum', ket: 'Mouse tidak terdeteksi.', cek: PERIKSA.slice(), tindakan: 'Penggantian mouse USB dengan perangkat cadangan lab.', hasil: 'Berfungsi' }
+  { no: 36, pc: 'PC-15', jenis: 'Perangkat Pendukung', tgl: '19 Des 2026', status: 'Selesai', pelapor: 'Mahasiswa Praktikum', ket: 'Mouse tidak terdeteksi.', cek: PERIKSA.slice(), tindakan: 'Penggantian mouse USB dengan perangkat cadangan lab.', hasil: 'Berfungsi' }
 ];
 
 const riwayat = [
-  ['PC-07', 'Blue Screen', 'Perbaikan berkas sistem Windows 10 Pro dan pembaruan driver', 'Berfungsi', '9 Des 2026', 'Asisten Lab'],
-  ['PC-15', 'Perangkat Pendukung', 'Penggantian mouse USB dengan perangkat cadangan lab', 'Berfungsi', '19 Des 2026', 'Asisten Lab'],
   ['PC-01', 'Komputer Tidak Dapat Dinyalakan', 'Pengecekan unit power supply oleh Staf Teknisi', 'Belum Berfungsi', '21 Des 2026', 'Staf Teknisi'],
+  ['PC-15', 'Perangkat Pendukung', 'Penggantian mouse USB dengan perangkat cadangan lab', 'Berfungsi', '19 Des 2026', 'Asisten Lab'],
   ['PC-12', 'Monitor Tidak Menyala', 'Pemasangan ulang kabel display dan penggantian kabel daya', 'Berfungsi', '14 Des 2026', 'Asisten Lab'],
-  ['PC-04', 'Gangguan CPU', 'Pembersihan kipas pendingin dan pemindaian Windows Defender', 'Berfungsi', '11 Des 2026', 'PJ Lab']
+  ['PC-04', 'Gangguan CPU', 'Pembersihan kipas pendingin dan pemindaian Windows Defender', 'Berfungsi', '11 Des 2026', 'PJ Lab'],
+  ['PC-07', 'Blue Screen', 'Perbaikan berkas sistem Windows 10 Pro dan pembaruan driver', 'Berfungsi', '9 Des 2026', 'Asisten Lab']
 ];
 
 let nomorBaru = 42;
@@ -317,7 +317,7 @@ function lapor(id = '', ti = false) {
       </div>
       ${ti ? `<div class="pasang">
         <div class="f"><label for="nim">NIM / NIP ${wajib}</label><input id="nim" maxlength="30" inputmode="numeric" value="${aman(isi.nim)}" placeholder="Contoh: 2306198421">${pesan('nim')}</div>
-        <div class="f"><label for="email">Email Kontak (pribadi) ${wajib}</label><input id="email" type="email" maxlength="100" value="${aman(isi.email)}" placeholder="nadia.putri@gmail.com">${pesan('email')}</div>
+        <div class="f"><label for="email">Email Kontak (pribadi) ${wajib}</label><input id="email" type="email" maxlength="100" value="${aman(isi.email)}" placeholder="Contoh: nama@example.com">${pesan('email')}</div>
       </div>` : `<div class="grup" role="radiogroup" aria-labelledby="l-pc"><span class="label" id="l-pc">Nomor PC ${wajib}</span><div class="pilih-pc">${DAFTAR_PC.map(x => radio('pc', x, x, 'pc')).join('')}</div>${pesan('pc')}</div>`}`,
     2: () => `<div class="row tengah"><h3>2. ${ti ? 'Pilih Layanan' : 'Jenis Gangguan'}</h3><span class="salah">* wajib diisi</span></div>
       <div class="grup" role="radiogroup" aria-labelledby="l-jenis"><span class="label" id="l-jenis">${ti ? 'Layanan' : 'Pilih gangguan'} ${wajib}</span><div class="pilih-jenis">${Object.entries(daftar).map(([k, l]) => radio('jenis', k, `<span class="ikon">${ikon(l.ikon)}</span>${l.nama}<span class="tanda">${ikon('check_circle')}</span>`, 'jenis')).join('')}</div>${pesan('jenis')}</div>
@@ -386,7 +386,7 @@ function lapor(id = '', ti = false) {
     }
     const no = nomorBaru++;
     const catatan = isi.catatan.trim();
-    tiket.unshift({ no, ti, pc: ti ? '–' : isi.pc, jenis: daftar[isi.jenis].nama, tgl: hariIni(), status: 'Dilaporkan', pelapor: `${isi.nama.trim()} (${isi.peran})`, ket: daftarGejala().join(', ') + '.' + (catatan ? ' Catatan: ' + catatan : ''), cek: [], tindakan: '', hasil: '' });
+    tiket.unshift({ no, ti, pc: ti ? '–' : isi.pc, jenis: daftar[isi.jenis].nama, tgl: hariIni(), status: 'Dilaporkan', pelapor: `${isi.nama.trim()} (${isi.peran})`, ...(ti && { nim: isi.nim.trim(), email: isi.email.trim(), berkas: wajibBerkas() ? isi.berkas.name : '' }), ket: daftarGejala().join(', ') + '.' + (catatan ? ' Catatan: ' + catatan : ''), cek: [], tindakan: '', hasil: '' });
     filterStatus = 'Semua';
     popup({ judul: ti ? 'Pengajuan berhasil dikirim' : 'Laporan berhasil dikirim', teks: `Akan diproses maksimal ${daftar[isi.jenis].sla}. Nomor tiket Anda:`, nomor: kode(no), utama: ['Lihat Tiket', '#tiket'], kedua: ['Kembali ke Beranda', '#beranda'] });
   }
@@ -424,16 +424,16 @@ function penanganan(no) {
   const t = tiket.find(t => t.no === +no);
   if (!t) return daftarTiket();
   const selesai = t.status === 'Selesai';
-  const data = [['Nomor Laporan', `<span style="font:600 14px/20px SourceCode,monospace">${kode(t.no)}</span>`], ...(t.ti ? [] : [['Nomor PC', `<b style="font-weight:600">${t.pc}</b>`]]), [t.ti ? 'Layanan' : 'Jenis Gangguan', `<b style="font-weight:600">${t.jenis}</b>`], ['Target SLA', `<b style="font-weight:600;color:var(--pistachio-tua)">Maksimal ${cariLayanan(t.jenis).sla}</b>`], [t.ti ? 'Pemohon' : 'Pelapor', aman(t.pelapor)], ['Tanggal', t.tgl], ['Keterangan', aman(t.ket)]];
+  const data = [[t.ti ? 'Nomor Tiket' : 'Nomor Laporan', `<span style="font:600 14px/20px SourceCode,monospace">${kode(t.no)}</span>`], ...(t.ti ? [] : [['Nomor PC', `<b style="font-weight:600">${t.pc}</b>`]]), [t.ti ? 'Layanan' : 'Jenis Gangguan', `<b style="font-weight:600">${t.jenis}</b>`], ['Target SLA', `<b style="font-weight:600;color:var(--pistachio-tua)">Maksimal ${cariLayanan(t.jenis).sla}</b>`], [t.ti ? 'Pemohon' : 'Pelapor', aman(t.pelapor)], ...(t.ti ? [['NIM / NIP', aman(t.nim)], ['Email Kontak', aman(t.email)], ...(t.berkas ? [['Lampiran', aman(t.berkas)]] : [])] : []), ['Tanggal', t.tgl], ['Keterangan', aman(t.ket)]];
   app.innerHTML = `
   <div class="row tengah"><a class="tautan kembali" style="align-self:center" href="#tiket">${ikon('arrow_back')}Kembali ke Daftar Tiket</a><span id="status" aria-live="polite">${statusTiket(t)}</span></div>
   <ol class="card garis-waktu" id="waktu" aria-label="Garis waktu status">${garisWaktu(t)}</ol>
   <div class="dua-kolom balik">
-    <aside class="card kotak" style="gap:24px"><h3>Data Laporan</h3><dl>${data.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></aside>
+    <aside class="card kotak" style="gap:24px"><h3>${t.ti ? 'Data Pengajuan' : 'Data Laporan'}</h3><dl>${data.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></aside>
     <section class="card kotak"><fieldset${selesai ? ' disabled' : ''}>
-      <div class="stack"><h3>Checklist Pemeriksaan Awal</h3><div class="periksa">${(t.ti ? PERIKSA_TI : PERIKSA).map(p => `<label><input type="checkbox" value="${p}"${t.cek.includes(p) ? ' checked' : ''}>${p}</label>`).join('')}</div></div>
+      <div class="stack"><h3>${t.ti ? 'Checklist Verifikasi' : 'Checklist Pemeriksaan Awal'}</h3><div class="periksa">${(t.ti ? PERIKSA_TI : PERIKSA).map(p => `<label><input type="checkbox" value="${p}"${t.cek.includes(p) ? ' checked' : ''}>${p}</label>`).join('')}</div></div>
       <div class="f"><label for="tindakan">${t.ti ? 'Tindakan' : 'Tindakan Perbaikan'}</label><textarea class="pendek" id="tindakan" maxlength="500" placeholder="Tuliskan tindakan yang dilakukan...">${aman(t.tindakan)}</textarea><span class="salah" id="e-tindakan"></span></div>
-      <div class="f"><span class="label" id="lh">Hasil Pengujian</span><div class="hasil" role="radiogroup" aria-labelledby="lh">${['Berfungsi', 'Belum Berfungsi'].map(h => `<label><input type="radio" name="hasil" value="${h}"${t.hasil === h ? ' checked' : ''}>${h}</label>`).join('')}</div><span class="salah" id="e-hasil"></span></div>
+      <div class="f"><span class="label" id="lh">Hasil Pengujian</span><div class="hasil" role="radiogroup" aria-labelledby="lh">${(t.ti ? ['Terpenuhi', 'Belum Terpenuhi'] : ['Berfungsi', 'Belum Berfungsi']).map(h => `<label><input type="radio" name="hasil" value="${h}"${t.hasil === h ? ' checked' : ''}>${h}</label>`).join('')}</div><span class="salah" id="e-hasil"></span></div>
       ${selesai ? '' : `<div class="kaki-form" style="padding-top:24px"><button class="btn emas" id="teruskan"${t.status === 'Diteruskan ke Teknisi' ? ' hidden' : ''}>${ikon('forward_to_inbox')}Teruskan ke Teknisi</button><button class="btn" id="selesaikan" style="margin-left:auto">${ikon('check_circle')}Selesaikan</button></div>`}
     </fieldset></section>
   </div>`;
@@ -458,13 +458,13 @@ function penanganan(no) {
     $('#e-hasil').textContent = t.hasil ? '' : 'Pilih hasil pengujian terlebih dahulu.';
     if (!tindakan) return $('#tindakan').focus();
     if (!t.hasil) return $('[name=hasil]').focus();
-    const berfungsi = t.hasil === 'Berfungsi';
+    const berfungsi = ['Berfungsi', 'Terpenuhi'].includes(t.hasil);
     if (!t.ti) riwayat.unshift([t.pc, t.jenis, tindakan, t.hasil, hariIni(), olehTeknisi ? 'Staf Teknisi' : 'Asisten Lab']);
     if (berfungsi) t.status = 'Selesai';
     else { t.status = t.teknisi ? 'Diteruskan ke Teknisi' : 'Ditangani'; t.hasil = ''; }
     popup(berfungsi
       ? { judul: 'Penanganan selesai', teks: t.ti ? `Layanan ${t.jenis} sudah selesai diproses.` : `${t.pc} berfungsi dan dapat digunakan kembali.`, nomor: kode(t.no), utama: t.ti ? ['Kembali ke Tiket', '#tiket'] : ['Lihat Riwayat', '#riwayat'], kedua: t.ti ? ['Kembali ke Beranda', '#beranda'] : ['Kembali ke Tiket', '#tiket'] }
-      : { judul: 'Penanganan dilanjutkan', teks: t.ti ? `Layanan ${t.jenis} belum berfungsi dan akan diproses kembali.` : `${t.pc} belum berfungsi. Hasil uji sudah dicatat di Riwayat.`, nomor: kode(t.no), utama: ['Kembali ke Tiket', '#tiket'], kedua: t.ti ? ['Kembali ke Beranda', '#beranda'] : ['Lihat Riwayat', '#riwayat'] });
+      : { judul: 'Penanganan dilanjutkan', teks: t.ti ? `Layanan ${t.jenis} belum terpenuhi dan akan diproses kembali.` : `${t.pc} belum berfungsi. Hasil uji sudah dicatat di Riwayat.`, nomor: kode(t.no), utama: ['Kembali ke Tiket', '#tiket'], kedua: t.ti ? ['Kembali ke Beranda', '#beranda'] : ['Lihat Riwayat', '#riwayat'] });
   };
 }
 
@@ -489,17 +489,19 @@ function informasi() {
   app.innerHTML = judul('Informasi Layanan', 'Latar belakang, tujuan, ruang lingkup, alur layanan, tanggung jawab pihak terkait, SLA, dan sumber daya Laboratorium F4191.') + `
   <section class="grid tiga">
     <article class="card"><h3>Latar Belakang</h3><p class="sub">Kegiatan praktikum di Laboratorium Komputer F4191 bergantung pada kesiapan perangkat keras dan perangkat lunak. Pencatatan gangguan yang terstruktur memastikan setiap kendala PC tertangani cepat dan terdokumentasi.</p></article>
-    <article class="card"><h3>Tujuan</h3><p class="sub">Memudahkan mahasiswa dan dosen melaporkan kerusakan komputer, mempercepat pemeriksaan awal oleh asisten laboratorium, serta menyediakan riwayat penanganan per unit PC.</p></article>
-    <article class="card"><h3>Ruang Lingkup</h3><p class="sub">Mencakup pelaporan, pemeriksaan awal, penanganan atau penerusan ke teknisi, pengujian ulang, hingga pencatatan riwayat seluruh PC dan perangkat pendukung di Laboratorium F4191.</p></article>
+    <article class="card"><h3>Tujuan</h3><p class="sub">Memudahkan mahasiswa dan dosen melaporkan kerusakan komputer, mempercepat pemeriksaan awal oleh asisten laboratorium, serta menyediakan riwayat penanganan per unit PC. Layanan ini juga memudahkan mahasiswa, dosen, dan staf mengajukan layanan TI kampus serta memantau prosesnya.</p></article>
+    <article class="card"><h3>Ruang Lingkup</h3><p class="sub">Mencakup pelaporan, pemeriksaan awal, penanganan atau penerusan ke teknisi, pengujian ulang, hingga pencatatan riwayat seluruh PC dan perangkat pendukung di Laboratorium F4191. Juga mencakup pengajuan layanan TI: ${Object.values(layananTI).map(l => l.nama).join(', ')}.</p></article>
   </section>
   <section class="card kotak" style="gap:24px"><h3>Alur Layanan</h3><div class="alur">
     <div><small>1</small>Dilaporkan</div>${panah}<div><small>2</small>Diperiksa</div>${panah}<div class="c"><small>3</small>Ditangani / Diteruskan ke Teknisi</div>${panah}<div class="d"><small>4</small>Diuji</div>${panah}<div class="e"><small>5</small>Selesai</div>
   </div></section>` +
   tabel('Tanggung Jawab', '22.4%', ['Pihak', 'Tanggung Jawab'], [
-    ['Mahasiswa / Dosen', 'Melaporkan gangguan komputer yang ditemukan selama kegiatan belajar atau praktikum.'],
+    ['Mahasiswa / Dosen', 'Melaporkan gangguan komputer yang ditemukan selama kegiatan belajar atau praktikum, serta mengajukan layanan TI.'],
+    ['Staf', 'Mengajukan layanan TI yang dibutuhkan.'],
     ['Asisten Laboratorium', 'Menerima laporan dan memeriksa awal kondisi monitor, CPU, kabel, serta perangkat terkait.'],
     ['PJ Laboratorium', 'Mengawasi proses penanganan dan berkoordinasi antara asisten laboratorium dengan teknisi.'],
-    ['Staf / Teknisi', 'Menangani perbaikan lanjutan pada perangkat keras, jaringan, maupun sistem operasi.']]) +
+    ['Staf / Teknisi', 'Menangani perbaikan lanjutan pada perangkat keras, jaringan, maupun sistem operasi.'],
+    ['Tim TI', 'Memverifikasi data dan persyaratan, lalu memproses pengajuan layanan TI sesuai SLA.']]) +
   tabel('Target Waktu Layanan (SLA)', '30%', ['Layanan', 'Target Penyelesaian'], Object.values({ ...layanan, ...layananTI }).map(l => [l.nama, `Maksimal ${l.sla}`])) +
   tabel('Sumber Daya', '25.3%', ['Kategori Sumber Daya', 'Daftar Perangkat &amp; Fasilitas'], [
     ['Perangkat Keras', 'PC, CPU, monitor, keyboard, mouse, kabel'],
